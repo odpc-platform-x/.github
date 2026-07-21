@@ -20,7 +20,7 @@
 
 ## 🔗 ลิงก์และเอกสารสำคัญ (Resources)
 
-* 🌐 **เว็บไซต์หลัก:** [www.odpcx.com](https://www.odpcx.com)
+* 🌐 **เว็บไซต์หลัก:** [www.odpcx.com](https://www.odpcx.com)  [odpc10.ddc.moph.go.th](odpc10.ddc.moph.go.th)
 * 📚 **เอกสารสำหรับนักพัฒนา (Developer Docs):** [docs.odpcx.com](https://docs.odpcx.com)
 
 ---
